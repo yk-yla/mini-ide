@@ -90,7 +90,7 @@
 - 根目录 EXE 被运行中的 IDE 锁定时，必须先获得用户同意，再通过 `--status`/`--can-quit` 确认状态并使用 `--quit` 正常退出；不能强杀或绕过锁定。
 - 打包完成后重新启动根目录 `mini-ide.exe`，用 CLI 验证 IPC；常驻模式下不要把窗口关闭按钮当成退出操作。
 - 交付前运行冒烟测试、必要的 `compileall` 和 `git diff --check`；失败必须先修复。
-- 修改 CLI、服务生命周期、日志、诊断、编译或构建预检行为后，检查 `C:\Users\Administrator\.claude\skills\mini-ide\SKILL.md` 是否需要同步。
+- 修改 CLI、服务生命周期、日志、诊断、编译或构建预检行为后，检查 `docs/cli.md`、`docs/runtime-units.md` 或 `docs/logging.md` 中的相关说明是否需要同步。
 
 ## 日志入口
 

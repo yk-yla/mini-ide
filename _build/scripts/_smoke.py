@@ -799,8 +799,9 @@ def development_workspace_lifecycle_check() -> list[str]:
                 plan.components[0].base_branch,
                 plan.components[0].base_commit, plan.components[0].task_branch,
                 plan.components[0].target_path, "webapp", "nginx", "AGENTS.md", "mini-ide",
-                "mine-dev-flow", "AI 必须自动读取并主持", "不需要主动输入 Skill 名称",
-                ".mine-dev-flow/state.json",
+                "当前会话提供 `mine-dev-flow` 时", "仅在使用该技能时", ".mine-dev-flow/state.json",
+                "技能不可用时，按本文件和 `context.md` 继续工作",
+                "提交、推送、同步、合并和删除仍需用户单独明确授权",
             )
             if any(text not in agents for text in required_agents_text):
                 failed.append(
